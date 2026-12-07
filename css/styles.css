@@ -1,0 +1,99 @@
+/* Final Project Requirement: External CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    background: #0A192F;
+    color: white;
+    padding: 1rem;
+}
+
+.nav-links {
+    display: flex;      /* Flexbox Requirement */
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: #1F6FEB;
+}
+
+.grid-layout {
+    display: grid;      /* Grid Requirement */
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card {
+    background: white;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.responsive-image {
+    width: 100%;
+    max-width: 600px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+input,
+textarea {
+    margin-bottom: 1rem;
+}
+
+button:focus,
+a:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid #1F6FEB;
+}
+
+/* Responsive Requirement */
+
+@media (max-width: 768px) {
+
+    .grid-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        flex-direction: column;
+    }
+
+}
