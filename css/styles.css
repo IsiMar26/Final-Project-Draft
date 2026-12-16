@@ -18,7 +18,7 @@ header, footer {
     color: var(--white);
 }
 
-main, section, header, footer {
+main, section, header, footer, .video-container {
     padding: 20px;
 }
 
