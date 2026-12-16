@@ -34,8 +34,7 @@ main, section, header, footer {
     text-decoration: none;
 }
 
-.nav-links a:hover,
-.nav-links a:focus {
+.nav-links a:hover, .nav-links a:focus {
     color: var(--blue);
 }
 
@@ -67,7 +66,7 @@ main, section, header, footer {
     position: relative;
     width: 100%;
     max-width: 800px;
-    padding: 10px
+    padding: 10px;
 }
 
 .video-container iframe {
@@ -95,22 +94,17 @@ form {
     max-width: 500px;
 }
 
-input,
-textarea {
+input, textarea {
     margin-bottom: 1rem;
 }
 
-button:focus,
-a:focus,
-input:focus,
-textarea:focus {
+button:focus, a:focus, input:focus, textarea:focus {
     outline: 3px solid var(--blue);
 }
 
 /* Responsive Requirement */
 
 @media (max-width: 768px) {
-
     .grid-layout {
         grid-template-columns: 1fr;
     }
@@ -118,5 +112,4 @@ textarea:focus {
     .nav-links {
         flex-direction: column;
     }
-
 }
