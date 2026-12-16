@@ -21,3 +21,14 @@ function generateTip() {
     document.querySelector("#tip").textContent =
         randomTip;
 }
+
+const form = document.querySelector("form");
+
+if (form) {
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.querySelector("#formMessage").textContent =
+            "Thank you! Your message has been submitted.";
+    });
+}
