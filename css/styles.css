@@ -18,7 +18,7 @@ header, footer {
     color: var(--white);
 }
 
-main, section, header, footer, .video-container {
+main, section, header, footer {
     padding: 20px;
 }
 
@@ -67,6 +67,7 @@ main, section, header, footer, .video-container {
     position: relative;
     width: 100%;
     max-width: 800px;
+    padding: 10px
 }
 
 .video-container iframe {
