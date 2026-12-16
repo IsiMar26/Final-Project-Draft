@@ -17,6 +17,8 @@
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="threats.html">Cyber Threats</a></li>
+            <li><a href="tools.html">Security Tools</a></li>
+            <li><a href="careers.html">Careers</a></li>
             <li><a href="contact.html">Contact & Resources</a></li>
         </ul>
     </nav>
@@ -42,6 +44,7 @@
     </p>
     </section>
 
+    <section>
     <h2>Useful Resources</h2>
 
     <ul>
@@ -49,6 +52,7 @@
         <li><a href="https://www.cyber.org">Cyber.org</a></li>
         <li><a href="https://www.netacad.com">Cisco Networking Academy</a></li>
     </ul>
+    </section>
 
     <section>
     <h2>Cybersecurity Career Areas</h2>
@@ -66,38 +70,27 @@
     <h2>Contact Form</h2>
 
     <form>
-
         <label for="name">Name *</label>
-        <input type="text" id="name" required>
+        <input type="text" id="name" name="name" required>
 
         <label for="email">Email *</label>
-        <input type="email" id="email" required>
+        <input type="email" id="email" name="email" required>
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+            <option>General Question</option>
+            <option>Cyber Threats</option>
+            <option>Security Tools</option>
+            <option>Careers</option>
+        </select>
 
         <label for="message">Message</label>
-        <textarea id="message"></textarea>
+        <textarea id="message" name="message"></textarea>
 
         <button type="submit">Submit</button>
-
     </form>
 
-    <section>
-    <h2>Remaining Work Before Final Submission</h2>
-
-        <!-- Final Project Requirement: Remaining Work List -->
-
-    <ul>
-        <li>Add video transcript</li>
-        <li>Validate HTML and CSS</li>
-        <li>Expand cybersecurity resource content</li>
-        <li>Test in Chrome and Firefox</li>
-        <li>Complete accessibility review</li>
-        <li>Test keyboard navigation on every page</li>
-        <li>Add additional cybersecurity content and images</li>
-        <li>Add final design refinements and visual improvements</li>
-        <li>Perform final quality assurance testing</li>
-    </ul>
-    </section>
-
+    <p id="formMessage"></p>
 
 </main>
 
