@@ -1,15 +1,25 @@
 /* Final Project Requirement: External CSS */
 
+:root {
+    --navy: #0A192F;
+    --blue: #1F6FEB;
+    --white: #FFFFFF;
+    --gray: #E5E7EB;
+}
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background: #f5f5f5;
+    background: var(--white);
 }
 
-header {
-    background: #0A192F;
-    color: white;
-    padding: 1rem;
+header, footer {
+    background: var(--navy);
+    color: var(--white);
+}
+
+main, section, header, footer {
+    padding: 20px;
 }
 
 .nav-links {
@@ -20,13 +30,13 @@ header {
 }
 
 .nav-links a {
-    color: white;
+    color: var(--white);
     text-decoration: none;
 }
 
 .nav-links a:hover,
 .nav-links a:focus {
-    color: #1F6FEB;
+    color: var(--blue);
 }
 
 .grid-layout {
@@ -43,7 +53,7 @@ header {
 }
 
 .card {
-    background: white;
+    background: var(--grey);
     padding: 1rem;
     border-radius: 5px;
 }
@@ -53,13 +63,25 @@ header {
     max-width: 600px;
 }
 
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
 table {
     border-collapse: collapse;
     width: 100%;
 }
 
 table, th, td {
-    border: 1px solid black;
+    border: 1px solid var(--navy);
 }
 
 th, td {
@@ -81,7 +103,7 @@ button:focus,
 a:focus,
 input:focus,
 textarea:focus {
-    outline: 3px solid #1F6FEB;
+    outline: 3px solid var(--blue);
 }
 
 /* Responsive Requirement */
